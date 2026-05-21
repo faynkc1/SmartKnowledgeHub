@@ -1,0 +1,111 @@
+# ============================================================
+# Smart Knowledge Hub — Main Configuration
+# ============================================================
+
+# --- LLM Provider ---
+# Supported: openai, azure, deepseek, ollama
+llm:
+  provider: deepseek
+  model: deepseek-v4-flash
+  api_key: ${DEEPSEEK_API_KEY}
+  base_url: "https://api.deepseek.com"
+  temperature: 0.1
+  max_tokens: 2048
+  # Azure-specific (only used when provider=azure)
+  azure_endpoint: ""
+  azure_api_version: "2024-08-01-preview"
+
+# --- Embedding Provider ---
+# Supported: openai, azure, ollama, sentence-transformers
+embedding:
+  provider: sentence-transformers
+  model: BAAI/bge-small-zh-v1.5
+  api_key: ${OPENAI_API_KEY}
+  base_url: ""
+  # Azure-specific
+  azure_endpoint: ""
+  azure_api_version: "2024-08-01-preview"
+  # Ollama default
+  ollama_base_url: "http://localhost:11434"
+
+# --- Vector Store ---
+# Supported: chroma
+vector_store:
+  provider: chroma
+  persist_directory: data/chroma
+  collection_name: hospital_knowledge
+
+# --- Splitter ---
+# Supported: recursive
+splitter:
+  provider: recursive
+  chunk_size: 300
+  chunk_overlap: 150
+  separators:
+    - "\n\n"
+    - "\n"
+    - "。"
+    - "."
+    - " "
+    - ""
+
+# --- Retrieval ---
+retrieval:
+  dense_top_k: 20
+  sparse_top_k: 20
+  final_top_k: 20
+  rrf_k: 60
+  enable_rerank: true
+
+# --- Reranker ---
+# Supported: none, llm, cross_encoder
+reranker:
+  provider: cross_encoder
+  model: "BAAI/bge-reranker-base"
+  top_m: 20
+  final_k: 5
+
+# --- Evaluation ---
+evaluation:
+  backends:
+    - custom
+
+# --- Ingestion ---
+ingestion:
+  batch_size: 32
+  chunk_refiner:
+    use_llm: false
+  image_captioner:
+    enabled: false
+
+# --- Conversation (v1.5 multi-turn support) ---
+conversation:
+  session_timeout_minutes: 2
+  max_history_turns: 10
+  enable_query_rewriting: true
+
+# --- Schema KB ---
+# Dedicated collection for table/column schema metadata (used by Text-to-SQL)
+schema_kb:
+  collection_name: schema_knowledge
+  top_k: 5
+
+# --- MySQL ---
+# Connection settings for structured data query (Text-to-SQL path)
+mysql:
+  host: ${MYSQL_HOST}
+  port: 3306
+  user: ${MYSQL_USER}
+  password: ${MYSQL_PASSWORD}
+  database: hospital_radiology
+  max_retries: 3
+
+# --- Query Planner ---
+# LLM-driven query task decomposition into structured/unstructured sub-tasks
+planner: {}
+
+# --- Observability ---
+observability:
+  log_dir: logs
+  enable_tracing: true
+  dashboard_port: 8501

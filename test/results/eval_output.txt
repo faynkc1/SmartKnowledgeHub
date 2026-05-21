@@ -1,0 +1,339 @@
+2026-05-12T18:09:23 [INFO] eval_generation: Loaded 20 QA pairs for generation evaluation
+2026-05-12T18:09:23 [INFO] eval_generation: [1/20] Evaluating: qa_001
+2026-05-12T18:09:23 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+============================================================
+Generation Evaluation (Faithfulness + Relevancy)
+============================================================
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 15766.39it/s]
+2026-05-12T18:09:38 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:09:39 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:09:39 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+C:\Users\LLFDSB\AppData\Roaming\Python\Python312\site-packages\jieba\_compat.py:18: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\Users\LLFDSB\AppData\Local\Temp\jieba.cache
+Loading model cost 0.308 seconds.
+Prefix dict has been built successfully.
+2026-05-12T18:09:40 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=做CT增强扫描前需要禁食多久？检查完多久能拿到报告？, keywords=['__', 'EN0', '增强', '扫描', '需要', '禁食', '多久', '检查', '拿到', '报告']
+2026-05-12T18:09:40 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:09:40 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:09:40 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:09:40 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:10:09 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=做CT增强扫描前需要禁食多久？检查完多久能拿到报告？, candidates=20, reranked=5
+2026-05-12T18:10:09 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:10:24 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:10:30 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:10:35 [INFO] eval_generation:   Faithfulness: 5/5, Relevancy: 5/5
+2026-05-12T18:10:35 [INFO] eval_generation: [2/20] Evaluating: qa_002
+2026-05-12T18:10:35 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 14370.29it/s]
+2026-05-12T18:10:41 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:10:41 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:10:41 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:10:41 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=放射科吕发金主任擅长什么领域？他的办公室在几号楼？, keywords=['放射科', '吕发金', '主任', '擅长', '领域', '办公室', '几号楼']
+2026-05-12T18:10:41 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:10:41 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:10:41 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:10:41 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:11:05 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=放射科吕发金主任擅长什么领域？他的办公室在几号楼？, candidates=20, reranked=5
+2026-05-12T18:11:05 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:11:15 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:11:18 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:11:22 [INFO] eval_generation:   Faithfulness: 5/5, Relevancy: 4/5
+2026-05-12T18:11:22 [INFO] eval_generation: [3/20] Evaluating: qa_003
+2026-05-12T18:11:22 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 14196.29it/s]
+2026-05-12T18:11:28 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:11:28 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:11:28 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:11:28 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=我有糖尿病正在服用二甲双胍，医生给我开了增强CT检查，我需要停药吗？停药多久？检查前后还有什么需要注意的？, keywords=['糖尿病', '正在', '服用', '二甲', '医生', '增强', '__', 'EN0', '检查', '需要', '停药', '多久', '前后', '还有', '注意']
+2026-05-12T18:11:28 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:11:28 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:11:28 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:11:28 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:11:50 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=我有糖尿病正在服用二甲双胍，医生给我开了增强CT检查，我需要停药吗？停药多久？检查前后还有什么需要注意的？, candidates=20, reranked=5
+2026-05-12T18:11:50 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:12:06 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:12:18 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:12:20 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 5/5
+2026-05-12T18:12:20 [INFO] eval_generation: [4/20] Evaluating: qa_004
+2026-05-12T18:12:20 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 14326.05it/s]
+2026-05-12T18:12:28 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:12:28 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:12:28 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:12:28 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=做磁共振检查时，体内有心脏支架的患者需要注意什么风险？检查前要取掉什么物品？, keywords=['磁共振', '检查', '体内', '心脏', '支架', '患者', '需要', '注意', '风险', '前要', '取掉', '物品']
+2026-05-12T18:12:28 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:12:28 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:12:28 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:12:28 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:12:49 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=做磁共振检查时，体内有心脏支架的患者需要注意什么风险？检查前要取掉什么物品？, candidates=20, reranked=5
+2026-05-12T18:12:49 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:13:06 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:13:20 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:13:24 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 5/5
+2026-05-12T18:13:24 [INFO] eval_generation: [5/20] Evaluating: qa_005
+2026-05-12T18:13:24 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 18386.98it/s]
+2026-05-12T18:13:31 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:13:31 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:13:31 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:13:31 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=CT平扫和CT增强有什么区别？哪个价格更贵？医保能报销吗？, keywords=['__', 'EN', 'EN1', '平扫', 'ct', '增强', '区别', '哪个', '价格', '更贵', '医保', '报销']
+2026-05-12T18:13:31 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:13:31 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:13:31 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:13:31 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:13:54 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=CT平扫和CT增强有什么区别？哪个价格更贵？医保能报销吗？, candidates=20, reranked=2
+2026-05-12T18:13:54 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:14:08 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:14:23 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:14:45 [INFO] eval_generation:   Faithfulness: 4/5, Relevancy: 3/5
+2026-05-12T18:14:45 [INFO] eval_generation: [6/20] Evaluating: qa_006
+2026-05-12T18:14:45 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 16601.38it/s]
+2026-05-12T18:14:52 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:14:52 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:14:52 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:14:52 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=我是孕妇，怀孕12周，最近头痛，医生建议做头颅CT，但我担心辐射对胎儿的影响。CT有辐射吗？有没有无辐射的替代检查？哪种更适合我的情况？, keywords=['孕妇', '怀孕', '__', 'EN0', '最近', '头痛', 'EN1', '建议', '头颅', 'ct', 'EN2', '担心', '辐射', '胎儿', '影响']
+2026-05-12T18:14:52 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:14:52 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:14:52 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:14:52 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:15:18 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=我是孕妇，怀孕12周，最近头痛，医生建议做头颅CT，但我担心辐射对胎儿的影响。CT有辐射吗？有没有无辐射的替代检查？哪种更适合我的情况？, candidates=20, reranked=5
+2026-05-12T18:15:18 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:15:41 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:15:53 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:15:58 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 5/5
+2026-05-12T18:15:58 [INFO] eval_generation: [7/20] Evaluating: qa_007
+2026-05-12T18:15:58 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 12736.10it/s]
+2026-05-12T18:16:07 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:16:07 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:16:07 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:16:07 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=在重庆医科大学附属第一医院做一次胸部CT平扫，三级医院的定价是多少？数字胶片服务包含在价格里吗？如果我要实体胶片要额外付多少钱？, keywords=['重庆', '医科大学', '附属', '第一', '医院', '一次', '胸部', '__', 'EN0', '平扫', '三级', '定价', '多少', '数字', '胶片']
+2026-05-12T18:16:07 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:16:07 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:16:07 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:16:07 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:16:33 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=在重庆医科大学附属第一医院做一次胸部CT平扫，三级医院的定价是多少？数字胶片服务包含在价格里吗？如果我要实体胶片要额外付多少钱？, candidates=20, reranked=3
+2026-05-12T18:16:33 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:16:49 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:17:06 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:17:15 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 4/5
+2026-05-12T18:17:15 [INFO] eval_generation: [8/20] Evaluating: qa_008
+2026-05-12T18:17:15 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 16821.76it/s]
+2026-05-12T18:17:26 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:17:26 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:17:26 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:17:26 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=放射科在袁家岗院区有哪些MRI设备？分别在几号楼？3.0T的MRI有哪些？, keywords=['放射科', '袁家', '院区', '哪些', '__', 'EN0', '设备', 'EN3', 'N1', '几号楼', '3.0', 'mri']
+2026-05-12T18:17:26 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:17:26 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:17:26 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:17:26 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:17:37 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=放射科在袁家岗院区有哪些MRI设备？分别在几号楼？3.0T的MRI有哪些？, candidates=20, reranked=1
+2026-05-12T18:17:37 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:17:44 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:18:00 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:18:07 [INFO] eval_generation:   Faithfulness: 4/5, Relevancy: 4/5
+2026-05-12T18:18:07 [INFO] eval_generation: [9/20] Evaluating: qa_009
+2026-05-12T18:18:07 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 13772.80it/s]
+2026-05-12T18:18:16 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:18:16 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:18:16 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:18:16 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=做冠脉CTA检查有什么特殊要求？需要做呼吸训练吗？检查前的心率控制要求是什么？, keywords=['冠脉', '__', 'EN0', '检查', '特殊要求', '需要', '呼吸', '训练', '心率', '控制', '要求']
+2026-05-12T18:18:16 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:18:16 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:18:16 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:18:16 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:18:48 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=做冠脉CTA检查有什么特殊要求？需要做呼吸训练吗？检查前的心率控制要求是什么？, candidates=20, reranked=2
+2026-05-12T18:18:48 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:19:00 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:19:09 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:19:17 [INFO] eval_generation:   Faithfulness: 5/5, Relevancy: 4/5
+2026-05-12T18:19:17 [INFO] eval_generation: [10/20] Evaluating: qa_010
+2026-05-12T18:19:17 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 16608.79it/s]
+2026-05-12T18:19:27 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:19:27 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:19:27 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:19:27 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=做腹部CT增强检查前需要喝多少水？为什么要喝水？检查前饮食上有什么限制？, keywords=['腹部', '__', 'EN0', '增强', '检查', '需要', '多少', '喝水', '饮食', '限制']
+2026-05-12T18:19:27 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:19:27 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:19:27 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:19:27 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:20:02 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=做腹部CT增强检查前需要喝多少水？为什么要喝水？检查前饮食上有什么限制？, candidates=20, reranked=5
+2026-05-12T18:20:02 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:20:21 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:20:35 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:20:38 [INFO] eval_generation:   Faithfulness: 2/5, Relevancy: 5/5
+2026-05-12T18:20:38 [INFO] eval_generation: [11/20] Evaluating: qa_011
+2026-05-12T18:20:38 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 17147.21it/s]
+2026-05-12T18:20:49 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:20:49 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:20:49 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:20:49 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=我在重庆做了一次CT检查，现在要去成都的医院看病，那边的医生能看到我在这边的CT影像吗？如果可以，需要什么手续？, keywords=['重庆', '一次', '__', 'EN0', '检查', '现在', '成都', '医院', '看病', '那边', '医生', 'EN1', '这边', 'ct', '影像']
+2026-05-12T18:20:49 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:20:49 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:20:49 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:20:49 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:20:57 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=我在重庆做了一次CT检查，现在要去成都的医院看病，那边的医生能看到我在这边的CT影像吗？如果可以，需要什么手续？, candidates=20, reranked=5
+2026-05-12T18:20:57 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:21:09 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:21:16 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:21:21 [INFO] eval_generation:   Faithfulness: 5/5, Relevancy: 4/5
+2026-05-12T18:21:21 [INFO] eval_generation: [12/20] Evaluating: qa_012
+2026-05-12T18:21:21 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 15249.67it/s]
+2026-05-12T18:21:34 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:21:34 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:21:34 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:21:34 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=做增强CT注射的碘对比剂对身体有害吗？对比剂在体内多久能排出去？有什么方法能加快排泄？, keywords=['增强', '__', 'EN0', '注射', '对比', '身体', '有害', '体内', '多久', '排出去', '方法', '加快', '排泄']
+2026-05-12T18:21:34 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:21:34 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:21:34 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:21:34 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:22:07 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=做增强CT注射的碘对比剂对身体有害吗？对比剂在体内多久能排出去？有什么方法能加快排泄？, candidates=20, reranked=5
+2026-05-12T18:22:07 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:22:18 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:22:31 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:22:38 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 5/5
+2026-05-12T18:22:38 [INFO] eval_generation: [13/20] Evaluating: qa_013
+2026-05-12T18:22:38 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 16068.40it/s]
+2026-05-12T18:22:48 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:22:48 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:22:48 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:22:48 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=一位80岁的老人来做CT检查，可以优先安排吗？如果行动不便需要床旁X线摄影，怎么预约？床旁检查和常规检查收费有什么不同？, keywords=['一位', '__', 'EN0', 'EN1', '老人', 'ct', '检查', '优先', 'EN2', '如果', '行动不便', '需要', '床旁', '摄影', '预约']
+2026-05-12T18:22:48 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:22:48 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:22:48 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:22:48 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:23:06 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=一位80岁的老人来做CT检查，可以优先安排吗？如果行动不便需要床旁X线摄影，怎么预约？床旁检查和常规检查收费有什么不同？, candidates=20, reranked=5
+2026-05-12T18:23:06 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:23:27 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:23:35 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:23:40 [INFO] eval_generation:   Faithfulness: 5/5, Relevancy: 4/5
+2026-05-12T18:23:40 [INFO] eval_generation: [14/20] Evaluating: qa_014
+2026-05-12T18:23:40 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 16194.22it/s]
+2026-05-12T18:23:51 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:23:51 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:23:51 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:23:51 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=放射科的DSA是做什么检查的？袁家岗院区有几台DSA？血管造影和普通CT增强有什么区别？, keywords=['放射科', '__', 'EN0', '检查', '袁家', 'EN1', 'EN2', 'sa', '血管', '造影', '普通', 'ct', '增强', '区别']
+2026-05-12T18:23:51 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:23:51 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:23:51 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:23:51 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:24:16 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=放射科的DSA是做什么检查的？袁家岗院区有几台DSA？血管造影和普通CT增强有什么区别？, candidates=20, reranked=5
+2026-05-12T18:24:16 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:24:38 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:25:01 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:25:10 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 4/5
+2026-05-12T18:25:10 [INFO] eval_generation: [15/20] Evaluating: qa_015
+2026-05-12T18:25:10 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 17343.95it/s]
+2026-05-12T18:25:21 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:25:21 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:25:21 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:25:21 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=我想在重医附一院做一次头颅MRI平扫，从预约到拿到报告，整个流程是怎样的？需要多长时间？大概要花多少钱？医保能报销吗？, keywords=['重医', '附一院', '一次', '头颅', '__', 'EN0', '平扫', '预约', '拿到', '报告', '整个', '流程', '怎样', '需要', '多长时间']
+2026-05-12T18:25:21 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:25:21 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:25:21 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:25:21 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:25:35 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=我想在重医附一院做一次头颅MRI平扫，从预约到拿到报告，整个流程是怎样的？需要多长时间？大概要花多少钱？医保能报销吗？, candidates=20, reranked=5
+2026-05-12T18:25:35 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:25:58 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:26:16 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:26:20 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 4/5
+2026-05-12T18:26:20 [INFO] eval_generation: [16/20] Evaluating: qa_016
+2026-05-12T18:26:20 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 12868.74it/s]
+2026-05-12T18:26:33 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:26:33 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:26:33 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:26:33 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=对比剂过敏反应有哪些表现？如果做增强CT时发生过敏反应，医护人员会怎么处理？, keywords=['对比', '过敏反应', '哪些', '表现', '如果', '增强', '__', 'EN0', '发生', '医护人员', '处理']
+2026-05-12T18:26:33 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:26:33 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:26:33 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:26:33 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:26:52 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=对比剂过敏反应有哪些表现？如果做增强CT时发生过敏反应，医护人员会怎么处理？, candidates=20, reranked=5
+2026-05-12T18:26:52 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:27:07 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:27:12 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:27:15 [INFO] eval_generation:   Faithfulness: 3/5, Relevancy: 5/5
+2026-05-12T18:27:15 [INFO] eval_generation: [17/20] Evaluating: qa_017
+2026-05-12T18:27:15 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 14751.85it/s]
+2026-05-12T18:27:29 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:27:29 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:27:29 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:27:29 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=备孕期间的男性和女性做CT检查有什么需要注意的？检查后多久可以开始备孕？, keywords=['备孕', '期间', '男性', '女性', '__', 'EN0', '检查', '需要', '注意', '多久', '开始']
+2026-05-12T18:27:29 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:27:29 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:27:29 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:27:29 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:27:43 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=备孕期间的男性和女性做CT检查有什么需要注意的？检查后多久可以开始备孕？, candidates=20, reranked=2
+2026-05-12T18:27:43 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:28:02 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:28:15 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:28:18 [INFO] eval_generation:   Faithfulness: 4/5, Relevancy: 5/5
+2026-05-12T18:28:18 [INFO] eval_generation: [18/20] Evaluating: qa_018
+2026-05-12T18:28:18 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 13395.51it/s]
+2026-05-12T18:28:29 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:28:29 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:28:29 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:28:29 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=做小肠CT增强检查有哪些特殊准备？需要吃什么泻药？饮食上有什么要求？检查过程大约多久？, keywords=['小肠', '__', 'EN0', '增强', '检查', '哪些', '特殊', '准备', '需要', '泻药', '饮食', '要求', '过程', '大约', '多久']
+2026-05-12T18:28:29 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:28:29 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:28:29 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:28:29 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:28:49 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=做小肠CT增强检查有哪些特殊准备？需要吃什么泻药？饮食上有什么要求？检查过程大约多久？, candidates=20, reranked=5
+2026-05-12T18:28:49 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:28:56 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:28:59 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:29:03 [INFO] eval_generation:   Faithfulness: 5/5, Relevancy: 4/5
+2026-05-12T18:29:03 [INFO] eval_generation: [19/20] Evaluating: qa_019
+2026-05-12T18:29:03 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 13365.45it/s]
+2026-05-12T18:29:09 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:29:09 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:29:09 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:29:09 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=一位患者手持两张检查申请单（一张CT平扫、一张增强MRI），如何安排检查顺序最合理？有哪些检查需要空腹？先做哪个后做哪个？, keywords=['一位', '患者', '手持', '两张', '检查', '申请单', '一张', '__', 'EN0', 'EN1', '增强', 'mri', '安排', '顺序', '合理']
+2026-05-12T18:29:09 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:29:09 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:29:09 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:29:09 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:29:40 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=一位患者手持两张检查申请单（一张CT平扫、一张增强MRI），如何安排检查顺序最合理？有哪些检查需要空腹？先做哪个后做哪个？, candidates=20, reranked=2
+2026-05-12T18:29:40 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:29:54 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:29:59 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:30:10 [INFO] eval_generation:   Faithfulness: 1/5, Relevancy: 5/5
+2026-05-12T18:30:10 [INFO] eval_generation: [20/20] Evaluating: qa_020
+2026-05-12T18:30:10 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loading BAAI/bge-small-zh-v1.5 ...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|██████████| 71/71 [00:00<00:00, 16084.89it/s]
+2026-05-12T18:30:16 [INFO] src.libs.embedding.sentence_transformer_embedding: SentenceTransformerEmbedding: loaded BAAI/bge-small-zh-v1.5
+2026-05-12T18:30:16 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:30:16 [INFO] src.libs.vector_store.chroma_store: ChromaStore: persist_dir=data/chroma, collection=hospital_knowledge, count=493
+2026-05-12T18:30:16 [INFO] src.core.query_engine.query_processor: QueryProcessor: query=放射科文化墙上写的核心价值观是什么？科室的愿景和使命分别是什么？, keywords=['放射科', '文化', '墙上', '核心', '价值观', '科室', '愿景', '使命', '分别']
+2026-05-12T18:30:16 [INFO] src.libs.vector_store.chroma_store: ChromaStore.query: top_k=20, filters={}
+2026-05-12T18:30:16 [INFO] src.ingestion.storage.bm25_indexer: BM25Indexer.load: 493 docs
+2026-05-12T18:30:16 [INFO] src.core.query_engine.fusion: RRF: dense=20 + sparse=20 → fused=20
+2026-05-12T18:30:16 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:30:27 [INFO] src.core.response.rag_generator: RAGGenerator.generate: query=放射科文化墙上写的核心价值观是什么？科室的愿景和使命分别是什么？, candidates=20, reranked=1
+2026-05-12T18:30:27 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=2
+2026-05-12T18:30:30 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:30:33 [INFO] src.libs.llm.deepseek_llm: DeepSeekLLM.chat: model=deepseek-v4-flash, messages=1
+2026-05-12T18:30:42 [INFO] eval_generation:   Faithfulness: 5/5, Relevancy: 4/5
+2026-05-12T18:30:42 [INFO] eval_generation: Results written to D:\Agent八股_项目_学习\chongqingyike_1\test\results\generation_results.json
+
+--- Summary ---
+Evaluated: 20 queries
+Average Faithfulness: 3.7/5
+Average Relevancy: 4.4/5
+Faithfulness distribution: {'1': 1, '2': 1, '3': 8, '4': 3, '5': 7}
+Relevancy distribution: {'1': 0, '2': 0, '3': 1, '4': 10, '5': 9}

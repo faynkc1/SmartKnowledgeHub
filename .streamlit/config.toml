@@ -1,0 +1,5 @@
+[server]
+# Disable file watcher to avoid transformers lazy-import noise
+# (torchvision not installed, but not needed by this project)
+# Trade-off: code changes require manual browser refresh
+fileWatcherType = "none"

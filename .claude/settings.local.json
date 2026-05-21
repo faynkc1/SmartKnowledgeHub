@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import docx; print\\('python-docx available'\\)\")",
+      "Bash(python -c \"import openpyxl; print\\('openpyxl available'\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python -m compileall src)",
+      "Bash(python -c \"from src.core.settings import load_settings; s = load_settings\\(\\); print\\('LLM Factory'\\); from src.libs.llm.base_llm import LLMFactory; print\\('Registered:', list\\(LLMFactory._registry.keys\\(\\)\\)\\); print\\('Embed Factory'\\); from src.libs.embedding.base_embedding import EmbeddingFactory; print\\('Registered:', list\\(EmbeddingFactory._registry.keys\\(\\)\\)\\); print\\('OK'\\)\")",
+      "Bash(python -m compileall test)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d['summary'], indent=2, ensure_ascii=False\\)\\)\")",
+      "Bash(conda run *)",
+      "Bash(python -c \"from src.core.settings import load_settings; s = load_settings\\(\\); print\\('ConversationSettings:', s.conversation\\)\")",
+      "Bash(python -c \"from src.core.conversation import ConversationalRAG, ConversationManager, Session, QueryRewriter, RewriterResult, generate_session_id; print\\('All imports OK'\\); rag = ConversationalRAG\\(load_settings\\(\\)\\); print\\('ConversationalRAG created'\\); from src.core.settings import load_settings\")",
+      "Bash(python -c \"from src.core.settings import load_settings; from src.core.conversation import ConversationalRAG; rag = ConversationalRAG\\(load_settings\\(\\)\\); print\\('OK, sid:', rag.new_session\\(\\)\\)\")",
+      "Bash(cmd /c \"conda run -n chongqingyike2 --no-capture-output python scripts/test_conversation.py\")",
+      "Bash(C:/Users/LLFDSB/.conda/envs/chongqingyike2/python.exe *)",
+      "Bash(where python *)",
+      "Bash(py --version)",
+      "Bash(/d/Anaconda/python *)",
+      "Bash(D:\\\\Anaconda\\\\envs\\\\chongqingyike2\\\\python.exe scripts/build_schema_kb.py --path dataset/ --no-llm)",
+      "Bash(/d/Anaconda/envs/chongqingyike2/python.exe scripts/build_schema_kb.py --path dataset/ --no-llm)",
+      "Read(//c/Users/LLFDSB/.conda/envs//**)",
+      "Read(//d/Anaconda/envs//**)",
+      "Read(//c/Users/LLFDSB/.conda/envs/**)",
+      "Bash(dir \"D:\\\\Anaconda\\\\envs\\\\\" 2>/dev/null)"
+    ]
+  }
+}
