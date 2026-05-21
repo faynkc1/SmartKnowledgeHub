@@ -1,0 +1,77 @@
+[
+  {
+    "id": "ret_001",
+    "query": "CT增强扫描前禁食多久",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_002",
+    "query": "二甲双胍增强CT停药时间",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_003",
+    "query": "MRI检查心脏支架风险",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_004",
+    "query": "CT平扫三级医院价格医保报销",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_005",
+    "query": "袁家岗院区3.0T MRI在几号楼",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_006",
+    "query": "冠脉CTA检查前心率控制要求",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_007",
+    "query": "腹部CT增强检查前喝水多少毫升",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_008",
+    "query": "碘对比剂在体内多久能排出去",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_009",
+    "query": "床旁X线摄影加收多少元",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_010",
+    "query": "备孕男性CT检查后多久可以备孕",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_011",
+    "query": "对比剂过敏反应处理肾上腺素",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_012",
+    "query": "CT报告多久能取急诊普通",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_013",
+    "query": "吕发金教授擅长领域肺结节",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_014",
+    "query": "放射科核心价值观技术规范诊断精准",
+    "expected_chunks_min": 1
+  },
+  {
+    "id": "ret_015",
+    "query": "数字胶片实体胶片收费15元",
+    "expected_chunks_min": 1
+  }
+]

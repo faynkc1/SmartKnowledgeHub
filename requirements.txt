@@ -1,0 +1,33 @@
+# Core
+pyyaml>=6.0
+
+# Vector Store
+chromadb>=0.4.0
+
+# Embedding (local, no API cost)
+sentence-transformers>=2.2.0
+
+# LLM clients
+openai>=1.0.0
+httpx>=0.25.0
+
+# Document loading
+pymupdf>=1.23.0
+python-docx>=1.0.0
+openpyxl>=3.1.0
+
+# RAG pipeline
+langchain>=0.1.0
+langchain-text-splitters>=0.1.0
+
+# BM25 sparse retrieval
+rank-bm25>=0.2.2
+
+# Chinese word segmentation
+jieba>=0.42
+
+# Dashboard
+streamlit>=1.28.0
+
+# PDF-to-Markdown (optional, for MarkItDown loader)
+markitdown>=0.0.1

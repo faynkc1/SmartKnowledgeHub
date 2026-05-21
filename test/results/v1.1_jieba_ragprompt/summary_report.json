@@ -1,0 +1,71 @@
+{
+  "timestamp": "2026-05-12T16:52:25.437838",
+  "version": "v1.1",
+  "config": {
+    "llm": "deepseek-v4-flash",
+    "embedding": "BAAI/bge-small-zh-v1.5",
+    "tokenizer": "jieba (Chinese word segmentation)",
+    "rag_prompt": "v1.1 (multi-source synthesis + partial knowledge + sub-question decomposition)",
+    "judge_prompt": "v1.1 (honest-cant-answer 3-4/5, retrieval-failure 1-2/5)",
+    "index": "493 chunks, 6 hospital documents"
+  },
+  "retrieval": {
+    "num_queries": 20,
+    "average_mrr": 0.5904,
+    "metrics_per_k": {
+      "Recall@2": 0.0349,
+      "Precision@2": 0.4,
+      "NDCG@2": 0.4,
+      "Hit@2": 0.7,
+      "Recall@3": 0.0467,
+      "Precision@3": 0.3667,
+      "NDCG@3": 0.3765,
+      "Hit@3": 0.7,
+      "Recall@4": 0.0596,
+      "Precision@4": 0.35,
+      "NDCG@4": 0.3637,
+      "Hit@4": 0.75,
+      "Recall@5": 0.0671,
+      "Precision@5": 0.31,
+      "NDCG@5": 0.3356,
+      "Hit@5": 0.75
+    }
+  },
+  "generation": {
+    "num_evaluated": 20,
+    "average_faithfulness": 3.85,
+    "average_relevancy": 4.25,
+    "faithfulness_distribution": {
+      "1": 0,
+      "2": 3,
+      "3": 6,
+      "4": 2,
+      "5": 9
+    },
+    "relevancy_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 11,
+      "5": 7
+    }
+  },
+  "v1.0_vs_v1.1": {
+    "retrieval": {
+      "v1.0_MRR": 0.6169,
+      "v1.1_MRR": 0.5904,
+      "v1.0_Hit5": 0.75,
+      "v1.1_Hit5": 0.75,
+      "note": "Hit@2 improved (0.60->0.70), BM25 sparse retrieval now contributes to fusion"
+    },
+    "generation": {
+      "v1.0_Relevancy": 2.6,
+      "v1.1_Relevancy": 4.25,
+      "v1.0_Faithfulness": 4.4,
+      "v1.1_Faithfulness": 3.85,
+      "v1.0_queries": 5,
+      "v1.1_queries": 20,
+      "note": "Relevancy huge improvement (+1.65). Faithfulness slight drop (4.4->3.85) is expected tradeoff: richer synthesis = more risk of cross-chunk inaccuracy"
+    }
+  }
+}

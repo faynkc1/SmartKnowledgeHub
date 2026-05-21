@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-05-12T19:33:34.825212",
+  "version": "v1.2",
+  "changes": [
+    "LLM Reranker enabled",
+    "Judge context aligned with generation",
+    "Chunk citation in prompt"
+  ],
+  "retrieval": {
+    "num_queries": 20,
+    "average_mrr": 0.6279,
+    "metrics_per_k": {
+      "Recall@2": 0.037,
+      "Precision@2": 0.425,
+      "NDCG@2": 0.4307,
+      "Hit@2": 0.75,
+      "Recall@3": 0.0489,
+      "Precision@3": 0.3833,
+      "NDCG@3": 0.4,
+      "Hit@3": 0.75,
+      "Recall@4": 0.0618,
+      "Precision@4": 0.3625,
+      "NDCG@4": 0.3832,
+      "Hit@4": 0.75,
+      "Recall@5": 0.0693,
+      "Precision@5": 0.32,
+      "NDCG@5": 0.3526,
+      "Hit@5": 0.75
+    }
+  },
+  "generation": {
+    "num_evaluated": 20,
+    "average_faithfulness": 3.7,
+    "average_relevancy": 4.4,
+    "faithfulness_distribution": {
+      "1": 1,
+      "2": 1,
+      "3": 8,
+      "4": 3,
+      "5": 7
+    },
+    "relevancy_distribution": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 10,
+      "5": 9
+    }
+  }
+}
